@@ -1,0 +1,33 @@
+# ─── Dependências ──────────────────────────────────────────────────────────
+node_modules/
+
+# ─── Banco de dados (dados financeiros pessoais) ───────────────────────────
+data/
+
+# ─── Sessão do WhatsApp (gerada no primeiro login) ─────────────────────────
+# Contém credenciais de autenticação — NUNCA suba isso
+auth/
+
+# ─── Logs ──────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Variáveis de ambiente ─────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ─── Chave da API (caso alguém mova para .env no futuro) ──────────────────
+*.key
+*.secret
+
+# ─── Sistema operacional ───────────────────────────────────────────────────
+.DS_Store        # Mac
+Thumbs.db        # Windows
+desktop.ini      # Windows
+
+# ─── Editores de código ────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
